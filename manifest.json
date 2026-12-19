@@ -1,0 +1,10 @@
+{
+  "id": "slow-reveal",
+  "name": "Slow Reveal",
+  "version": "0.4.1",
+  "minAppVersion": "1.15.1",
+  "description": "Reveal text gradually, like typing, when another program writes to an open note or when you open one.",
+  "author": "Michele Zhu",
+  "isDesktopOnly": true,
+  "authorUrl": "https://github.com/Michele-Zhu"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "slow-reveal",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Slow Reveal, a plugin for Obsidian. main.js is loaded by Obsidian as is; the dependencies are only for the tests.",
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "devDependencies": {
+    "@codemirror/state": "^6.4.0",
+    "@codemirror/view": "^6.26.0",
+    "jsdom": "^24.0.0"
+  },
+  "license": "MIT"
+}
